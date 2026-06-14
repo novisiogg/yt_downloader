@@ -1,0 +1,16 @@
+[project]
+name = "yt-downloader"
+version = "0.1.0"
+description = "downloads youtube media using yt-dlp"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "imageio-ffmpeg>=0.6.0",
+    "yt-dlp>=2026.6.9",
+]
+
+[project.scripts]
+ytdl = "main:download_media"
+
+[tool.uv]
+package = true
